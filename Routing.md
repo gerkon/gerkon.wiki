@@ -1,4 +1,3 @@
-#Routing
 [Adding a route](#adding-a-route)
 ####Route rules
 
@@ -6,7 +5,11 @@
 
 [Routes with optional parts](#routes-with-optional-parts)
 
-[Basic routes](#basic-rules)
+[Routes with parameters](#routes-with-parameters)
+
+[Routes with asterisks](#routes-with-asterisk)
+
+[Request method restriction](#request-method-restriction)
 
 ####Controllers
 
@@ -60,7 +63,7 @@ Gerkon.route('/user/<userId>', function(req, res){
 
 The rule above matches to /user/65, /user/Miky89 etc. Also you get parameter userId in your controller.
 
-##Routes with asterisks
+##Routes with asterisk
 
 You can use asterisk symbol (*) as "any characters".
 
@@ -72,7 +75,7 @@ Gerkon.route('/foo*', function(req, res){
 
 The rule above matches to any url starts from /foo (/foo, /foobar, /foo/bar, /foo/ etc).
 
-##Define request method for route
+##Request method restriction
 
 You can restrict route by request method or a list of methods this route will handle. If you don't specify method route will handle requests of any method.
 

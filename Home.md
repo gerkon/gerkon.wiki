@@ -1,3 +1,4 @@
 Welcome to the gerkon wiki!
 
-Routing
+#Table of contents
+[[Routing|Routing]]

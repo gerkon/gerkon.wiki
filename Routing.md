@@ -1,7 +1,7 @@
 [Adding a route](#adding-a-route)
 ####Route rules
 
-[Basic routes](#basic-rules)
+[Basic routes](#basic-routes)
 
 [Routes with optional parts](#routes-with-optional-parts)
 
@@ -10,10 +10,6 @@
 [Routes with asterisks](#routes-with-asterisk)
 
 [Request method restriction](#request-method-restriction)
-
-####Controllers
-
-[Basic controllers](#basic-controllers)
 
 ##Adding a route
 

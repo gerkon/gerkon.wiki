@@ -17,11 +17,11 @@ Route can be added by using the `.route` method.
 
 ####Gerkon.route([methods], rule, controller)
 
-**methods** _{Array|string}_ Method or an array of methods allowed by this route.
+**methods** _{string|Array}_ Method or an array of methods allowed by this route.
 
 **rule** _{string}_ Routing rule. Required.
 
-**controller** _{Function}_ Route controller. Controller. Required.
+**controller** _{function|Array}_ Route controller or array of controllers. Required. If array provided controllers will be executed by the order.
 
 ##Basic routes
 
@@ -92,3 +92,5 @@ Gerkon.route(['get', 'post'], '/get-and-post-page', function(req, res){
 ```
 
 This route will handle requests by GET and POST method. But it won't handle PUT, DELETE or HEAD method requests.
+
+Also Gerkon has **.get(rule, controller)** and **.post(rule, controller)** shorthands to add route with specified request method.
